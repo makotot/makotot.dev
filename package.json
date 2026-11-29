@@ -65,7 +65,7 @@
     "oxlint-tsgolint": "7.0.2009",
     "pandacss-preset-typography": "0.1.6",
     "playwright": "1.65.1",
-    "postcss": "8.5.33",
+    "postcss": "8.5.34",
     "storybook": "10.6.9",
     "typescript": "6.0.3",
     "velite": "0.4.0",
