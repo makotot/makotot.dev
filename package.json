@@ -69,7 +69,7 @@
     "storybook": "10.6.10",
     "typescript": "6.0.3",
     "velite": "0.4.0",
-    "vite": "8.4.0",
+    "vite": "8.4.1",
     "vitest": "5.1.2"
   },
   "packageManager": "pnpm@12.26.0"
