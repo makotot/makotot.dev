@@ -55,7 +55,7 @@
     "@vitest/eslint-plugin": "1.6.28",
     "babel-plugin-react-compiler": "19.1.0-rc.3",
     "eslint": "9.39.5",
-    "eslint-config-next": "16.5.1",
+    "eslint-config-next": "16.5.2",
     "eslint-config-prettier": "10.2.0",
     "eslint-plugin-oxlint": "1.98.0",
     "eslint-plugin-storybook": "11.0.5",
