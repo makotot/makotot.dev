@@ -60,7 +60,7 @@
     "eslint-plugin-oxlint": "1.98.0",
     "eslint-plugin-storybook": "11.0.7",
     "npm-run-all2": "9.1.0",
-    "oxfmt": "0.83.0",
+    "oxfmt": "0.84.0",
     "oxlint": "1.98.0",
     "oxlint-tsgolint": "7.1.2000",
     "pandacss-preset-typography": "0.1.6",
