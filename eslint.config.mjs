@@ -2,7 +2,6 @@ import { defineConfig, globalIgnores } from 'eslint/config';
 import nextVitals from 'eslint-config-next/core-web-vitals';
 import panda from '@pandacss/eslint-plugin';
 import storybook from 'eslint-plugin-storybook';
-import prettier from 'eslint-config-prettier';
 import vitest from '@vitest/eslint-plugin';
 import oxlint from 'eslint-plugin-oxlint';
 
@@ -24,9 +23,6 @@ const eslintConfig = defineConfig([
 
   // Vitest flat recommended config
   vitest.configs.recommended,
-
-  // Disable Prettier-conflicting rules
-  prettier,
 
   // Override default ignores of eslint-config-next.
   globalIgnores([
