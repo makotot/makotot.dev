@@ -60,6 +60,15 @@ MDX posts support custom components: `<Callout>` and `<Tweet>`
 - `panda.config.ts` - CSS configuration with typography preset
 - `next.config.mjs` - Auto-triggers Velite build, enables typedRoutes
 
+### TypeScript 7
+
+TypeScript 6 and 7 are installed side by side, because `typescript-eslint` (used by `eslint-config-next`) still needs the TypeScript 6 compiler API:
+
+- `@typescript/native` - Alias of `typescript@7`. Provides the `tsc` command (`pnpm run tsc`)
+- `typescript` - Alias of `@typescript/typescript6`. Provides the compiler API for linting, and `next build` also type-checks with it
+
+Once `typescript-eslint` supports TypeScript 7, replace both with a plain `typescript` dependency.
+
 ### Testing
 
 **Framework**: Vitest + @storybook/addon-vitest + Playwright
