@@ -49,6 +49,7 @@ pnpm storybook        # Component development UI (port 6006)
 - Component styles live in `index.module.css` next to `index.tsx`
 - `src/app/globals.css` holds the CSS reset, color tokens (`--color-*`) and base styles, each in a cascade layer
 - `src/components/Prose/index.module.css` holds the article typography. Its nested `base` and `size` layers are order-dependent, so keep rules in their layer
+- `pnpm run tsc` checks class names against the CSS through the `css-modules-content-mapper` content mapper, configured in `tsconfig.typecheck.json`. Editors, `next build` and oxlint read `tsconfig.json` and do not check them
 - The `md` breakpoint is `48rem` (`@media (width >= 48rem)`)
 
 MDX posts support custom components: `<Callout>` and `<Tweet>`
