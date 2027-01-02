@@ -14,6 +14,11 @@ const nextConfig = {
     },
   },
   typedRoutes: true,
+  // next/image is not used, so keep sharp (about 19MB per function) out of the
+  // deployed functions. Remove this when adopting next/image optimization.
+  outputFileTracingExcludes: {
+    '/**': ['**/node_modules/**/@img/**', '**/node_modules/**/sharp/**'],
+  },
   experimental: {
     typedEnv: true,
   },
