@@ -1,6 +1,6 @@
 import { PropsWithChildren } from 'react';
-import { prose } from '@/styled-system/recipes';
+import styles from './index.module.css';
 
 export function Prose(props: PropsWithChildren) {
-  return <article className={prose()}>{props.children}</article>;
+  return <article className={styles.root}>{props.children}</article>;
 }

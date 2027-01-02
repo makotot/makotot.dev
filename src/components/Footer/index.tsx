@@ -1,6 +1,6 @@
 import { SiBluesky, SiGithub, SiZenn, SiX } from 'react-icons/si';
-import { sva } from '@/styled-system/css';
 import { SocialLink } from '@/src/components/SocialLink';
+import styles from './index.module.css';
 
 export function Footer() {
   return (
@@ -30,26 +30,3 @@ export function Footer() {
     </footer>
   );
 }
-
-const styles = sva({
-  slots: ['root', 'list'],
-  base: {
-    root: {
-      marginTop: 'auto',
-      marginInline: 'auto',
-      width: 'full',
-      maxWidth: '3xl',
-      padding: '4',
-      md: {
-        width: '2/3',
-        padding: '8',
-      },
-    },
-    list: {
-      display: 'flex',
-      alignItems: 'center',
-      justifyContent: 'center',
-      gap: '4',
-    },
-  },
-})();

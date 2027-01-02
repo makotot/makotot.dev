@@ -1,0 +1,13 @@
+.root {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 48rem;
+  padding: 1rem;
+}
+
+@media (width >= 48rem) {
+  .root {
+    width: 66.666667%;
+    padding: 2rem;
+  }
+}

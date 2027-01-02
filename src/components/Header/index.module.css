@@ -1,0 +1,19 @@
+.root {
+  margin-inline: auto;
+  width: 100%;
+  max-width: 48rem;
+  padding: 1rem;
+}
+
+.logo {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+@media (width >= 48rem) {
+  .root {
+    width: 66.666667%;
+    padding: 2rem;
+  }
+}

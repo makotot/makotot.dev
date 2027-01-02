@@ -1,0 +1,13 @@
+.root {
+  padding-block: 0.25rem;
+  padding-inline: 0.5rem;
+  border-radius: 0.25rem;
+  background-color: #000;
+  color: #fff;
+  font-size: 0.75rem;
+}
+
+.arrow {
+  display: block;
+  fill: #000;
+}
