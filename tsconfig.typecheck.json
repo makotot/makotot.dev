@@ -1,0 +1,6 @@
+{
+  // Kept out of tsconfig.json because type-aware oxlint always reads that file
+  // and rejects `contentMappers` (it has no `--runExternalCode` equivalent).
+  "extends": "./tsconfig.json",
+  "contentMappers": [{ "package": "css-modules-content-mapper" }]
+}

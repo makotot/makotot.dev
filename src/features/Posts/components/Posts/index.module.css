@@ -1,0 +1,30 @@
+.item {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 1.5rem;
+}
+
+.item + .item {
+  margin-top: 1.25rem;
+}
+
+.time {
+  color: var(--color-gray-500);
+  font-size: 0.875rem;
+  white-space: nowrap;
+}
+
+.link {
+  text-wrap-style: pretty;
+}
+
+.link:hover {
+  text-decoration: underline;
+}
+
+.external {
+  padding: 0.125rem;
+  background-color: var(--color-gray-700);
+  color: var(--color-gray-100);
+  font-size: 0.75rem;
+}

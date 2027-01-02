@@ -1,22 +1,12 @@
 import { defineConfig, globalIgnores } from 'eslint/config';
 import nextVitals from 'eslint-config-next/core-web-vitals';
-import panda from '@pandacss/eslint-plugin';
 import storybook from 'eslint-plugin-storybook';
 import vitest from '@vitest/eslint-plugin';
 import oxlint from 'eslint-plugin-oxlint';
 
-// Panda CSS's recommended config is now an async factory that preloads the
-// Panda project (config load + compiler) so rule visitors run synchronously.
-const pandaRecommended = await panda.configs.recommended({
-  configPath: './panda.config.ts',
-});
-
 const eslintConfig = defineConfig([
   // Next.js base + TypeScript setup (flat config array)
   ...nextVitals,
-
-  // Panda CSS rules
-  { ...pandaRecommended, name: 'panda/recommended' },
 
   // Storybook flat recommended config
   ...storybook.configs['flat/recommended'],
@@ -30,7 +20,6 @@ const eslintConfig = defineConfig([
     '.next/**',
     'out/**',
     'build/**',
-    'styled-system/**',
     'next-env.d.ts',
     'storybook-static/**',
     'coverage/**',

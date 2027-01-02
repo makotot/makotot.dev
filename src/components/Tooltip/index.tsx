@@ -4,7 +4,7 @@ import {
   TooltipTrigger,
   OverlayArrow,
 } from 'react-aria-components';
-import { sva } from '@/styled-system/css';
+import styles from './index.module.css';
 
 type Props = {
   content: React.ReactNode;
@@ -26,21 +26,3 @@ export function Tooltip({ content, children }: Props) {
     </TooltipTrigger>
   );
 }
-
-const styles = sva({
-  slots: ['root', 'arrow'],
-  base: {
-    root: {
-      backgroundColor: 'black',
-      color: 'white',
-      paddingBlock: '1',
-      paddingInline: '2',
-      borderRadius: 'sm',
-      fontSize: 'xs',
-    },
-    arrow: {
-      display: 'block',
-      fill: 'black',
-    },
-  },
-})();

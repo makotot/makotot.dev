@@ -31,7 +31,6 @@
     ".next/types/**/*.ts",
     "next.config.mjs",
     ".velite",
-    "styled-system",
     ".next/dev/types/**/*.ts"
   ],
   "exclude": ["node_modules"]

@@ -1,0 +1,13 @@
+.root {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 2rem;
+  height: 2rem;
+  border: 1px solid var(--color-gray-800);
+}
+
+.root:hover {
+  background-color: var(--color-gray-700);
+  color: #fff;
+}

@@ -15,7 +15,6 @@
     "out/**",
     "build/**",
     "next-env.d.ts",
-    "styled-system/**",
     "storybook-static/**",
     "coverage/**"
   ],

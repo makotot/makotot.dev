@@ -1,0 +1,21 @@
+.root {
+  margin-top: auto;
+  margin-inline: auto;
+  width: 100%;
+  max-width: 48rem;
+  padding: 1rem;
+}
+
+.list {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 1rem;
+}
+
+@media (width >= 48rem) {
+  .root {
+    width: 66.666667%;
+    padding: 2rem;
+  }
+}

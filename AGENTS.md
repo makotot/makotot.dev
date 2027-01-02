@@ -5,8 +5,8 @@ This file provides guidance to AI coding agents when working with code in this r
 ## Commands
 
 ```bash
-pnpm dev              # Start dev server (runs Panda codegen + parallel Velite watch + Next.js Turbopack)
-pnpm build            # Production build (Panda codegen + Velite + Next.js)
+pnpm dev              # Start dev server (runs parallel Velite watch + Next.js Turbopack)
+pnpm build            # Production build (Velite + Next.js)
 pnpm lint             # oxlint + ESLint
 pnpm format:check     # oxfmt check
 pnpm format:write     # oxfmt write
@@ -21,7 +21,7 @@ pnpm storybook        # Component development UI (port 6006)
 
 - **Next.js 16** with App Router and Turbopack
 - **Velite** for MDX content management (compiles posts from `/content/posts` to `.velite`)
-- **Panda CSS** for styling (generates utilities to `/styled-system`)
+- **CSS Modules** for styling (`index.module.css` co-located with each component)
 - **React 19** with react-aria-components for accessible UI
 
 ### Project Structure
@@ -35,7 +35,6 @@ pnpm storybook        # Component development UI (port 6006)
 
 /content/posts            # MDX blog posts with frontmatter
 /.velite                  # Generated content (posts.json, types) - gitignored
-/styled-system            # Generated Panda CSS utilities
 ```
 
 ### Content Pipeline
@@ -47,17 +46,17 @@ pnpm storybook        # Component development UI (port 6006)
 
 ### Styling Patterns
 
-Two Panda CSS APIs used:
-
-- `css()` - Atomic utility API for element-specific styles
-- `sva()` - Slot variant API for component composition (see `Posts` component)
+- Component styles live in `index.module.css` next to `index.tsx`
+- `src/app/globals.css` holds the CSS reset, color tokens (`--color-*`) and base styles, each in a cascade layer
+- `src/components/Prose/index.module.css` holds the article typography. Its nested `base` and `size` layers are order-dependent, so keep rules in their layer
+- `pnpm run tsc` checks class names against the CSS through the `css-modules-content-mapper` content mapper, configured in `tsconfig.typecheck.json`. Editors, `next build` and oxlint read `tsconfig.json` and do not check them
+- The `md` breakpoint is `48rem` (`@media (width >= 48rem)`)
 
 MDX posts support custom components: `<Callout>` and `<Tweet>`
 
 ### Key Configuration
 
 - `velite.config.mts` - Post schema and MDX processing with Shiki
-- `panda.config.ts` - CSS configuration with typography preset
 - `next.config.mjs` - Auto-triggers Velite build, enables typedRoutes
 
 ### TypeScript 7
